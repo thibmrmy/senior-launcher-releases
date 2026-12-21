@@ -1,11 +1,11 @@
 {
-  "versionCode": 64,
-  "versionName": "0.64",
-  "apk": "https://github.com/thibmrmy/senior-launcher-releases/releases/download/v0.64/senior-launcher-0.64.apk",
-  "sha256": "2916bf269ca35402f06e9fcb102ca114f676f5c95679d8a73b087ebb6909f595",
+  "versionCode": 65,
+  "versionName": "0.65",
+  "apk": "https://github.com/thibmrmy/senior-launcher-releases/releases/download/v0.65/senior-launcher-0.65.apk",
+  "sha256": "6a236f5f19dd8badf40f1dba6635866aae9dd7a05ac8a64ad9df78d2bfbebaef",
   "changes": [
-    "Mise à jour seulement depuis les réglages du launcher",
-    "Photos reçues : zoom",
-    "Volet : bouton Rotation auto"
+    "Plus d'avertissement « appli conçue pour une ancienne version d'Android »",
+    "Les prochaines mises à jour s'installent sans la fenêtre d'Android",
+    "Après l'autorisation d'installer, retour automatique dans le launcher"
   ]
 }
