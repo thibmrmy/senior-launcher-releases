@@ -1,0 +1,10 @@
+{
+  "versionCode": 62,
+  "versionName": "0.62",
+  "apk": "https://github.com/thibmrmy/senior-launcher-releases/releases/download/v0.62/senior-launcher-0.62.apk",
+  "sha256": "4786587ac164eb96f9e6dcc745cc70b075df4c04215b18679d7025f9dc8b9d61",
+  "changes": [
+    "Mise à jour à distance : le launcher vérifie chaque jour s'il existe une nouvelle version.",
+    "Photos reçues : retour à la même place dans la liste."
+  ]
+}
