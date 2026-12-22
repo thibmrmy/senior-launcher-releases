@@ -1,9 +1,10 @@
 {
-  "versionCode": 66,
-  "versionName": "0.66",
-  "apk": "https://github.com/thibmrmy/senior-launcher-releases/releases/download/v0.66/senior-launcher-0.66.apk",
-  "sha256": "84bd6aa47567a5d7b820d61e9af5d263c738759f59a04b4e73d3c9f213147bcd",
+  "versionCode": 67,
+  "versionName": "0.67",
+  "apk": "https://github.com/thibmrmy/senior-launcher-releases/releases/download/v0.67/senior-launcher-0.67.apk",
+  "sha256": "f2746c567e98462e2421ed56737d3f0f4afbdb66b5b5034175184ae11ce5de6f",
   "changes": [
-    "Paramètres : la version installée tout en haut"
+    "Nouveau bouton « Parler » sur l'accueil : dire « Appeler Marie » ou « Envoyer un message à Marie » ouvre le bon écran",
+    "À activer dans les Paramètres du launcher, avec l'autorisation du micro"
   ]
 }
